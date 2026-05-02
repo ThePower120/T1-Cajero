@@ -22,9 +22,20 @@
                          saldo += deposito;
                          Console.WriteLine("Deposito realizado");
                          break;
-                    case 3:
-                        Console.WriteLine("Retirar dinero");
-                        break;
+                   case 3:
+                         Console.Write("Ingrese monto: ");
+                            double retiro = double.Parse(Console.ReadLine());
+
+                            if (retiro <= saldo)
+                            {
+                            saldo -= retiro;
+                            Console.WriteLine("Retiro realizado");
+                            }
+                            else
+                            {
+                            Console.WriteLine("Fondos insuficientes");
+                            }
+                          break;
                     case 4:
                         Console.WriteLine("Saliendo...");
                         break;
