@@ -7,7 +7,7 @@ int opcion;
                 Console.WriteLine("2. Depositar dinero");
                 Console.WriteLine("3. Retirar dinero");
                 Console.WriteLine("4. Salir");
-               Console.Write("Elige una opcion: ");
+               Console.Write("¿Que desea hacer hoy? Elija una opcion: ");
 
                     if (!int.TryParse(Console.ReadLine(), out opcion))
                     {
@@ -17,16 +17,16 @@ int opcion;
                 switch (opcion)
                 {
                    case 1:
-                        Console.WriteLine($"Saldo actual: {saldo}");
+                        Console.WriteLine($"Su saldo actual es : {saldo}");
                         break;
                     case 2:
-                         Console.Write("Ingrese monto: ");
+                         Console.Write("Ingrese el monto: ");
                         double deposito = double.Parse(Console.ReadLine());
                          saldo += deposito;
-                         Console.WriteLine("Deposito realizado");
+                         Console.WriteLine("Deposito exitoso");
                          break;
                    case 3:
-                         Console.Write("Ingrese monto: ");
+                         Console.Write("Ingrese el monto: ");
                             double retiro = double.Parse(Console.ReadLine());
 
                             if (retiro <= saldo)
@@ -40,7 +40,7 @@ int opcion;
                             }
                           break;
                     case 4:
-                        Console.WriteLine("Saliendo...");
+                        Console.WriteLine("Gracias por su visita. Saliendo...");
                         break;
                 }
 
