@@ -1,4 +1,4 @@
-﻿ int opcion;
+﻿ double saldo = 0;
 
             do
             {
@@ -13,8 +13,8 @@
 
                 switch (opcion)
                 {
-                    case 1:
-                        Console.WriteLine("Consultar saldo");
+                   case 1:
+                        Console.WriteLine($"Saldo actual: {saldo}");
                         break;
                     case 2:
                         Console.WriteLine("Depositar dinero");
