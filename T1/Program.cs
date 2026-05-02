@@ -17,8 +17,11 @@
                         Console.WriteLine($"Saldo actual: {saldo}");
                         break;
                     case 2:
-                        Console.WriteLine("Depositar dinero");
-                        break;
+                         Console.Write("Ingrese monto: ");
+                        double deposito = double.Parse(Console.ReadLine());
+                         saldo += deposito;
+                         Console.WriteLine("Deposito realizado");
+                         break;
                     case 3:
                         Console.WriteLine("Retirar dinero");
                         break;
