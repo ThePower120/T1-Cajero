@@ -7,10 +7,13 @@
                 Console.WriteLine("2. Depositar dinero");
                 Console.WriteLine("3. Retirar dinero");
                 Console.WriteLine("4. Salir");
-                Console.Write("Elige una opcion: ");
+               Console.Write("Elige una opcion: ");
 
-                opcion = int.Parse(Console.ReadLine());
-
+                    if (!int.TryParse(Console.ReadLine(), out opcion))
+                    {
+                    Console.WriteLine("Opcion invalida");
+                    continue;
+                    }
                 switch (opcion)
                 {
                    case 1:
