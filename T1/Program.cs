@@ -1,5 +1,5 @@
 ﻿ double saldo = 0;
-
+int opcion;
             do
             {
                 Console.WriteLine("\n--- MENU ---");
